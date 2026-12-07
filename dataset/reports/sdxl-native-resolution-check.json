@@ -1,0 +1,38 @@
+{
+  "test": "actual installed SDXL U-Net forward with meta tensors",
+  "limitations": "shape only; no VAE, weights, GPU, optimizer, or quality test",
+  "torch_version": "2.7.0+cu128",
+  "sd_scripts_commit": "6721028c79ee85a78b3a06dfd8954dae310a1cce",
+  "vae_spatial_factor": 8,
+  "results": [
+    {
+      "canvas_size": 16,
+      "latent_size": 2,
+      "status": "shape_fail",
+      "error_type": "RuntimeError",
+      "error": "Sizes of tensors must match except in dimension 1. Expected 2 in dimension 2 but got 1 for tensor number 1 in the list"
+    },
+    {
+      "canvas_size": 32,
+      "latent_size": 4,
+      "status": "shape_pass",
+      "output_shape": [
+        1,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "canvas_size": 64,
+      "latent_size": 8,
+      "status": "shape_pass",
+      "output_shape": [
+        1,
+        4,
+        8,
+        8
+      ]
+    }
+  ]
+}

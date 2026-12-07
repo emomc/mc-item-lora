@@ -1,0 +1,2282 @@
+{
+  "source_repository": "https://github.com/KaleidoscopeMods/KaleidoscopeCookery",
+  "source_commit": "2f4e386ce23f49a385ddf003c67fc6415c55417a",
+  "asset_license": "CC BY-NC-SA 4.0",
+  "attribution": "Copyright (c) 2025, Kaleidoscope Official Production Team",
+  "native_resolution": [
+    16,
+    16
+  ],
+  "selected_count": 171,
+  "excluded_count": 4,
+  "trigger": "kc_item16",
+  "rgb_background": [
+    255,
+    255,
+    255
+  ],
+  "resampling": "none; all selected images remain native 16x16",
+  "rgba": "unchanged source PNG files",
+  "rgb": "alpha composited on white; paired with UTF-8 captions",
+  "status": "staged only; captions need review; no training started",
+  "split": "not split; group item variants before any held-out evaluation",
+  "samples": [
+    {
+      "file": "apple_platter.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/apple_platter.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "f4ff9f46fea364be5daa33db30f70df48ecf2d154f2a4792a350a1bb811afe64",
+      "rgba_pixels_sha256": "6c4c0a7a26ee6919668b1a04a92a13f4ce1c2de72dbe224236691a87c0753bd4",
+      "rgb_sha256": "6ce6f171286b11a6699330c0872de996c934b7799ce15249f93564b9527249ce",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, apple platter, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.apple_platter"
+    },
+    {
+      "file": "bamboo_tube_rice.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/bamboo_tube_rice.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "6c2f01d3c244d97e95f79755cc7a4d7bfefe593efeff856f47c1e223815534b6",
+      "rgba_pixels_sha256": "79c86b9654ed63f3acfb0d95781435fe325e41475796839cd93832cdc902bb2e",
+      "rgb_sha256": "2787d1040724903815db78f29877d784dc0c5f5c980c6e3905a7177802098f91",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, bamboo tube rice, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.bamboo_tube_rice"
+    },
+    {
+      "file": "baozi.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/baozi.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "b4cc9e8508f30a3f401a337bfc2fa6193078b2cffb8406364289e5b82fb312fe",
+      "rgba_pixels_sha256": "bfbe90dd3796f577ac6644bd5a3056a6ec11eb8f0d01cdcb1b8148f00aede15f",
+      "rgb_sha256": "fdf1732e1bb9c58b47af9225b663ba418c5cb123cbaa096ca60c6f39214d15f6",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, baozi, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.baozi"
+    },
+    {
+      "file": "baozi_plate.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/baozi_plate.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "255866e0397c9ae32193146575963f45e10f4b277fd664da048713bc24f64d84",
+      "rgba_pixels_sha256": "72ea56f351a91da1a8066f1c4c7a53eab2d3617311918ebbfce49cebadcd4241",
+      "rgb_sha256": "031ec2773906787d03f2810140b845a465430dacdb86f7106c72957e5f4ad3bd",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, plate of baozi, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.baozi_plate"
+    },
+    {
+      "file": "barley_tea.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/barley_tea.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "e6fbb3a3750b0d8fa0b2b3693b74967891843908c57c84f1430debd5c5047e9e",
+      "rgba_pixels_sha256": "5e92c33c128c1f650dd4f9a753f5ef54af516513c36b26dd8d33766c163fc13f",
+      "rgb_sha256": "e013f990d0205238e32e08b05a825a8468d756261682995dc42bc304cca802ef",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, wheat aroma oolong tea, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.barley_tea"
+    },
+    {
+      "file": "barley_tea_bag.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/barley_tea_bag.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "639e6b92319c92076bfb641a8d4dd814508e20d0e8a2fa67943dd6b2f2f4ea5d",
+      "rgba_pixels_sha256": "ba7c1908ba8b8dd73486b16fd815f528df603ea7590c4d66f8f6f19d1a981bf9",
+      "rgb_sha256": "16206690975e257196b746f9d8cc5901e4cb6b909122a34812e21ad948359665",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, wheat aroma oolong tea bag, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.barley_tea_bag"
+    },
+    {
+      "file": "beef_meatball_soup.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/beef_meatball_soup.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "29647cb955ed59f14ba12b6f9af3c59cbfcc21dc2007193fefaf2b23685e2698",
+      "rgba_pixels_sha256": "55c73a556d14acc9f2e9c1adbeabbd50314b633ec148e21d37ec35b824363c11",
+      "rgb_sha256": "1d2d081aa24c9d8d852c38aa3c9a1b1bdbd57294c1ae6f3e5c42d6ecbd2e27fe",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, beef meatball soup, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.beef_meatball_soup"
+    },
+    {
+      "file": "beef_noodle.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/beef_noodle.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "25c24ad7b1c7a6a3f3281d4201b945657fb64a6e33e6a4856ab6d30c2ccb3800",
+      "rgba_pixels_sha256": "f6302776820b9601ab7e5d16ee167443617be41406795273d3e778a94b66f1e3",
+      "rgb_sha256": "b7f434f829d12236a48c3eaba5e49b54de4884a4ff072294ea6939ea2b2c09b3",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, beef noodle, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.beef_noodle"
+    },
+    {
+      "file": "berry_platter.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/berry_platter.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "0e0c8e5be5d03fc3e784bc21525175238b4c750ec0c4af94aab6b2cb964a1689",
+      "rgba_pixels_sha256": "af95b4b57c19519bc9cf9e6c78c0805a75b916937515efdac123a47dde408472",
+      "rgb_sha256": "d1e4dc338459db04e2338171d1c0c81e69a2ad3e014d0ee17fd2f3801cd891e7",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, berry platter, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.berry_platter"
+    },
+    {
+      "file": "biluochun.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/biluochun.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "914335e1054c333c83037decb12c764de49c96594205fcb3342a99dcfff1294c",
+      "rgba_pixels_sha256": "ed90f3f316acdb60b3486e442bbdc69d000064ad3a4777e020367248f6a9ae21",
+      "rgb_sha256": "f5b1e144ae370be704c2c4b800e289a80f0210dbcfdd98b150486ce889b6c936",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, biluochun, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.biluochun"
+    },
+    {
+      "file": "biluochun_tea_bag.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/biluochun_tea_bag.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "52f4852aa291cd40477adb1eac3ada456ba1b7dacf1a4ef377158f3d91e1fdca",
+      "rgba_pixels_sha256": "5218eedbcc1133cd4cc4f6b95cc4c250dd798f561591175102b2b9187deacab2",
+      "rgb_sha256": "a788aec7378c4681e8dd0196a3b913c4ea52723f2bf6e2120af5a967fa760115",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, biluochun tea bag, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.biluochun_tea_bag"
+    },
+    {
+      "file": "blaze_lamb_chop.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/blaze_lamb_chop.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "d37a11651770e032efafa36cd04f1960de65b550466c9c5d771ad68cee77c703",
+      "rgba_pixels_sha256": "c2741ae85b9867a688ab47f03bcff37c2255df98f5f810c3d976ccb3dcb1b907",
+      "rgb_sha256": "671f58611499f7dcdd5272bf902c33e3d5099fb362d99a56ec2562dfc84ee174",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, blaze lamb chop, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.blaze_lamb_chop"
+    },
+    {
+      "file": "borscht.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/borscht.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "5a42a1b5eba36529a10c104c369ecd779219a518e9f00b90c07621edf2fc732c",
+      "rgba_pixels_sha256": "b8cc3435a8294da20364501a38ccf53a7dc27fffc75149a6abc892841997bdc7",
+      "rgb_sha256": "6f94c7c7c358752085a777c0e82fab3bbf4d9cf6d41dc739760f3b08776d5ebf",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, borscht, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.borscht"
+    },
+    {
+      "file": "braised_beef.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/braised_beef.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "a7628070309e53d2158103c875df261421de8d153774f4a90e7474b4c2f7ba49",
+      "rgba_pixels_sha256": "d9169ddebc8733e1e2ce7adab83d6e326ab40f9cf305853b93befde3a6f18255",
+      "rgb_sha256": "65cd8423ec6b9ac8c2194c18d8b436b524402fda28e0ae49dc14fd3949d1abe6",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, braised beef, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.braised_beef"
+    },
+    {
+      "file": "braised_beef_rice_bowl.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/braised_beef_rice_bowl.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "c811e6e9223d17c49a2ac476ea9e7d90024f75ed9ee2bb6e1c304066b5e47681",
+      "rgba_pixels_sha256": "5848070a5cab8f0d1de3733d860959c57e6bab8210c9ca4f532050440532c96b",
+      "rgb_sha256": "11f8bcbe48b4a355f05aabef7c9a21376efbddd16c13731be260c8a3b7cf03d8",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, braised beef on rice, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.braised_beef_rice_bowl"
+    },
+    {
+      "file": "braised_beef_with_potatoes.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/braised_beef_with_potatoes.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "bfa54d07222ce3482d8baaf13d04873d026ad471d8b94b80b0d4b62a51a32993",
+      "rgba_pixels_sha256": "9d023867da4b03825147c4ade9983520af8a0659bc17539827043fe23cfa027f",
+      "rgb_sha256": "43ef962236a7dcd60163fdff85105a7b5d62c0e0a2385de23a55a5e40db92990",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, braised beef with potatoes, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.braised_beef_with_potatoes"
+    },
+    {
+      "file": "braised_pork_ribs.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/braised_pork_ribs.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "25e37338e8c861ad2a8c01ab7400d6ca7e3f78ab4da394ca6493f8eca203c3f0",
+      "rgba_pixels_sha256": "bf5a87b8c4d6cf2a6c8bb9019819b14390fb500c287e14cca0be964610e5f47b",
+      "rgb_sha256": "b3f02eb3182d580322793de46db47d692200b5a65b5f9e433b7199d20cadf2cb",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, braised pork ribs, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.braised_pork_ribs"
+    },
+    {
+      "file": "brown_mushroom_pot_soup.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/brown_mushroom_pot_soup.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "a36e379e129b4f47e87159b22524e0c67602229c554ca7e8f7b3825f4e971907",
+      "rgba_pixels_sha256": "4c4e9cf28ffcd24b4a2d9d4bbac059be8a5fc00c57010a59b17f345dce5ec20d",
+      "rgb_sha256": "e49de704b09e652e09e8a201f600509c4d563e46e153ac942c1dd113a617091c",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, brown mushroom pot soup, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.brown_mushroom_pot_soup"
+    },
+    {
+      "file": "buddha_jumps_over_the_wall.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/buddha_jumps_over_the_wall.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "942c3152c99e06275525ed9d098849d6941839add9455a2bc1516c859b55c6cb",
+      "rgba_pixels_sha256": "ed33eee9826f3e91e1cae46adb47088b18dfc90aed3cc3a1cb42fb0d72c19c67",
+      "rgb_sha256": "c8110131fc991a1fa3c9d560bc4757801385aa225cfe93d25845e694cfcca3c8",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, buddha jumps over the wall, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.buddha_jumps_over_the_wall"
+    },
+    {
+      "file": "butter_tea.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/butter_tea.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "b47d9de3bec044406c0560c2be9022262ca03b3efe4eac8ac395a72af47cde3e",
+      "rgba_pixels_sha256": "cc8d9e70f9031fe97804a35996064b48dd67768e19bce67245f65c97f8770eb9",
+      "rgb_sha256": "cac1c48518c8f7f8356d4074e86718267daeedae897275a1558ffc6da73a62d7",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, butter tea, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.butter_tea"
+    },
+    {
+      "file": "butter_tea_bag.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/butter_tea_bag.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "2e11be3b4c48116759f5c04e0a670521098c1f57f6d806253ccde3b491db45ea",
+      "rgba_pixels_sha256": "ffb06e68cbd4c111a0b924b78f4bad2b4b4f25b3dabbc71aebf9b33f21b4e3f6",
+      "rgb_sha256": "aacca3a71133387ee2973acb33503e5a57632ab286cc6c5909c1cdf564796246",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, butter tea bag, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.butter_tea_bag"
+    },
+    {
+      "file": "candied_potato.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/candied_potato.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "2a8a5ebdc321204e7b1eee2ec7b87d636d98dc87af9bc6cefac41b5db7e15c55",
+      "rgba_pixels_sha256": "18080faf62ceb72e874defa40dd2df39b2c6bd2bc49f14f0a0b28b139488b320",
+      "rgb_sha256": "74b67d9f5b12652febf43b435d3d02dbb30fdf920bd124c9ec518f6d7099bb55",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, candied potatoes, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.candied_potato"
+    },
+    {
+      "file": "caterpillar.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/caterpillar.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "79ab64372762fb5e2f8dd5cd767a9af90c2c941931be219513931d47cb84fee4",
+      "rgba_pixels_sha256": "6dc93c72976e610e7a9010fe3b90aecc289e770aac20a881bc270b39611f9d86",
+      "rgb_sha256": "9ab5322dc994897340103345d4c389c9533af687822204f3ee4efc561e6dbb48",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, caterpillar, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.caterpillar"
+    },
+    {
+      "file": "chicken_and_mushroom_stew.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/chicken_and_mushroom_stew.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "ee78b21550304d969be87e977ac7a73cb1ae69100a1529e9794ab6cb5bb1fb66",
+      "rgba_pixels_sha256": "d528149c941821426525bfc5a4ed3e0eddcbbdbb445bd1b75121516400a6c829",
+      "rgb_sha256": "babc89fe061875eb0804e7ae54905517702308f0c0582eb932b60c9b364ae7f4",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, chicken and mushroom stew, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.chicken_and_mushroom_stew"
+    },
+    {
+      "file": "chili_seed.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/chili_seed.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "bd15207cd7e283a40bb4dc38568e3e4902658b64398f26772e9193d51c1e908d",
+      "rgba_pixels_sha256": "b88fa33894a78dc4db90538848b3405e6621f3a87ccbd5f34b6d295a3cbcd342",
+      "rgb_sha256": "e66b4fc44c103a586c3f158a577243c2bdb605f62794e0fdfbac514b29d784a4",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, chili seed, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.chili_seed"
+    },
+    {
+      "file": "chorus_fried_egg.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/chorus_fried_egg.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "9d54b8696aa4e13cf597fdadd8b221504fcfe28f760696e6b0a6ca4c08ced95c",
+      "rgba_pixels_sha256": "a8b9bafd54fa23f8cd93783031bb4d1d0e74f994e15eb6eeb8d414b56bf51bda",
+      "rgb_sha256": "51197bb11f63f280705749720b6a32f01a79e64e58d0a24a3cbdfd038a45b860",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, chorus fried egg, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.chorus_fried_egg"
+    },
+    {
+      "file": "chorus_fruit_platter.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/chorus_fruit_platter.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "b54717d8de1b8f81282b60f960f4c670fe3a199bba55f1fb8a215b008375697d",
+      "rgba_pixels_sha256": "d501378c58cc5bd08b6828b7fc1441daa7478e7ff59377a5a24bcfd817839ea0",
+      "rgb_sha256": "e53780670864181b2219092cc21ec282d2134e5e3f3e961f89a67270e1ec72cc",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, chorus fruit platter, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.chorus_fruit_platter"
+    },
+    {
+      "file": "clay_pot_milk_tea.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/clay_pot_milk_tea.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "493ccbbcd8a7a7c71a5c578cd3c375a429225de3e0fa1f2c703f60cc46869d3c",
+      "rgba_pixels_sha256": "529b69c119c7f2d08f3b8603937b0e6c4a800f2b654b6e864de005e343eec718",
+      "rgb_sha256": "88996347464af182a1d64fd013e09a2efd726638d8ff64080b882e6a73a33c84",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, clay pot milk tea, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.clay_pot_milk_tea"
+    },
+    {
+      "file": "cold_cut_ham_slices_gui.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/cold_cut_ham_slices_gui.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "3e8ed48721f84d24e450666636a5a67d979afebf38ce07834423466e359426aa",
+      "rgba_pixels_sha256": "5f5a2668e4ca4b7397b80ccbcee119792625c3bc1360356771ae6308cbb6cbd6",
+      "rgb_sha256": "674676a05cd10f18d3b9b3fe284fe40b62fe9236384ddb8c7ade40f0232ffcba",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, cold cut ham slices, isolated on a white background",
+      "label_source": "manual filename/state label"
+    },
+    {
+      "file": "cold_roasted_meat.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/cold_roasted_meat.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "a823ca9ae84869e68122f082aeb69a61b309e746af9e70d93c0dcac51e87073c",
+      "rgba_pixels_sha256": "37b857633d22ac38da1e07a248276f53a8a7591a7d0dc2002051e90aaede22d6",
+      "rgb_sha256": "6113da42bb39ed9e61d4952d6cf39a34ab9b37bcb43d3ee41d538d037bbfe7a8",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, cold roasted meat, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.cold_roasted_meat"
+    },
+    {
+      "file": "cold_style_sashimi.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/cold_style_sashimi.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "fa8f3d51a07b91743f7711cc98900112031a7404e5e4f3d3cec1ff5590e614d4",
+      "rgba_pixels_sha256": "35fbff0933b5610b432ada144177ab534428ee3444695a4de21b4024c8ccb346",
+      "rgb_sha256": "16c56bf3dec6089f2a142ba57f9a9c72f7cfd2cab4bb6ac2a0e950ceddb0f078",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, frost style sashimi, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.cold_style_sashimi"
+    },
+    {
+      "file": "cooked_cow_offal.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/cooked_cow_offal.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "335665eb5653d03ff818256c6ac3b88cdb5768b89dd93aabd8b18cca6bea78ea",
+      "rgba_pixels_sha256": "0f1fd7e272fc09677e2d48e484f2559d340038e73ed7cdad974a4c8e8da4968b",
+      "rgb_sha256": "3987b110723e9cc0b33c4baf0ef2d10b975a60d66aa842eea5f775ab064d27dd",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, cooked cow offal, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.cooked_cow_offal"
+    },
+    {
+      "file": "cooked_cut_small_meats.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/cooked_cut_small_meats.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "b9a02a2f1b4e44b56d69b0957681453fd582a7483d0374f91fdba1125f7c3966",
+      "rgba_pixels_sha256": "538628f377c919f03e4a40e8b4c437118226c90651ce9523d07664ece3f4b320",
+      "rgb_sha256": "aa3be9c844d6fba28eb2dba14354f83de80ce052c46372a4495288f90c71f885",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, cooked meat cuts, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.cooked_cut_small_meats"
+    },
+    {
+      "file": "cooked_lamb_chops.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/cooked_lamb_chops.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "60f8054620550fa96e4d6d4dfe01bb5e96c17e1c12deca1131c7076f966e20d8",
+      "rgba_pixels_sha256": "d0487fc536a9570a1ceb34ce48d1258f3319b281d4f06d65774d69f8a34340b5",
+      "rgb_sha256": "57183deefafc0b0e9f2aad9bb435c721d22f416b599a1d20a627231bcf719e8b",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, cooked lamb chops, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.cooked_lamb_chops"
+    },
+    {
+      "file": "cooked_meatball.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/cooked_meatball.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "aff3eddd351d32eb75331076d5b53a33c6a39403cc96d89896f43083e9b32370",
+      "rgba_pixels_sha256": "77c844c2ba61883f5fc1e228a6d4e344cad18efb3b5f04b7ea4686657fc93433",
+      "rgb_sha256": "de6a33ce65fd1aeb3a3138f6879f313b3fe4d44723d95bfe08ee263ee99bc129",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, cooked meatball, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.cooked_meatball"
+    },
+    {
+      "file": "cooked_pork_belly.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/cooked_pork_belly.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "34579c89ce6333aaf447e2473a21f6e8972d42086d8d6b94b7822720d7138faf",
+      "rgba_pixels_sha256": "32655e3bdb10c9b7420dadd7b6bc36a954a2238a20125c5c4ab80ffe53b848f6",
+      "rgb_sha256": "0082781569b6bfdb800349b4faf4cc10e37b88284eeab434714aa02c9bb9c040",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, cooked pork belly, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.cooked_pork_belly"
+    },
+    {
+      "file": "cooked_rice.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/cooked_rice.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "66ad237d37856a1d7827337797c71fdc383cf63068f9bbcebb10190150ea1a5b",
+      "rgba_pixels_sha256": "705a3f4ec408b4fd3ee097553ce6369fd4f1c4f5fd670148531c607d48a5dbe9",
+      "rgb_sha256": "b7fd282d16351413641ace187ee153681cf111e4c69785660ded5a3045061a5c",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, cooked rice, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.cooked_rice"
+    },
+    {
+      "file": "crimson_fungus_pot_soup.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/crimson_fungus_pot_soup.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "afe600498606a9a50cf9ea63e81a7c0cb84f341f4c1e9fb509550b4313c21ce1",
+      "rgba_pixels_sha256": "d53412630625744c12ee83933043da3ce45f4afe0cf4ddb8dfbb1e61733c52a9",
+      "rgb_sha256": "28842cecf30ef98333f544f43c12d5bfc10385cf97a21babfc7d8ccce6d11630",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, crimson fungus pot soup, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.crimson_fungus_pot_soup"
+    },
+    {
+      "file": "crystal_lamb_chop.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/crystal_lamb_chop.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "529ed125a08c32bbf9d74795e59f281b8f000aa36b797c307bd2d7c202e119b0",
+      "rgba_pixels_sha256": "37bd95e31ccd5bd32e0e6297852c6d5ff16168dbf7f35e266a9ce771442bf6a7",
+      "rgb_sha256": "c1baa937c5f14d08fed4616c40751f0e47468ce148201ede2202c537bcfc0361",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, crystal lamb chop, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.crystal_lamb_chop"
+    },
+    {
+      "file": "dark_cuisine.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/dark_cuisine.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "4744b9a50af0c483cecdb2de58cabb2ec7bbbff9d38d9ef4c3daba20c152da69",
+      "rgba_pixels_sha256": "81cac7192555d3617af4b3ae7039addac705153f602dd00bc284506e0dd09b6c",
+      "rgb_sha256": "28c9bcacab098a359988cc2becfb0ef1b5cb01098b022559ecb1309effe926e9",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, dark cuisine, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.dark_cuisine"
+    },
+    {
+      "file": "desert_style_sashimi.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/desert_style_sashimi.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "a6600c7d789a0180b709298d93cd754af8d0c730f717508d6346ec8bcd03f011",
+      "rgba_pixels_sha256": "60881859f58bdb67c54f40aeb95d4ba29ad3b1d92031aedba9202bb950bba31a",
+      "rgb_sha256": "6fd150a36d91f575d8ab971bf122a86b8bbd815b2c1aedfe03fcf3c449777568",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, desert style sashimi, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.desert_style_sashimi"
+    },
+    {
+      "file": "diamond_kitchen_knife.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/diamond_kitchen_knife.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "bcc8d404ab72788b49b4fea46a578df3e1f94dbaf0e72fe39d65d4bd4bc85e0e",
+      "rgba_pixels_sha256": "ca117674cb8565d9c7b31be8f35e9f1d80567353d8449c8c200caf2dda737adc",
+      "rgb_sha256": "e38a6af6d51eda39141a0010309678b1fbda20c133d40aeec4f807dc02cf47f2",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, diamond kitchen knife, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.diamond_kitchen_knife"
+    },
+    {
+      "file": "dongpo_pork.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/dongpo_pork.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "6cd2af6f0d93474105cc87a0cb76cc6762c642f06ada9bd77ce5dcbe81e76ea0",
+      "rgba_pixels_sha256": "405c2bb8e132a7ab703df7fafa8e0b1f41882be6acc57312a7123a23f0d24122",
+      "rgb_sha256": "15791636928ae600e4506a0f78c37821ce11c093fb3df5f9321123083c48057b",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, dongpo pork, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.dongpo_pork"
+    },
+    {
+      "file": "donkey_burger.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/donkey_burger.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "ef89e468147fcd80fb35cf1b2ec5da2b61d477198ba5142e2deb0aab16e0f9d4",
+      "rgba_pixels_sha256": "779c2e10b4e2bfc16671c6250e01ee923ceee4db4956d81df3d8243ae3c65d0d",
+      "rgb_sha256": "9c5ae5dbf0a279951f2b830ac98b91412042fe627fdd9ab99d4eee3ab2bf483f",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, donkey burger, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.donkey_burger"
+    },
+    {
+      "file": "dough_drop_soup.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/dough_drop_soup.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "407ea8097f24c727e9a5bde779ebae2e1843f7cd20c8b2c3545b95637b8e8a74",
+      "rgba_pixels_sha256": "3729111debaae6263bc788bdc93e94ba322745d110c7f0e5246a57055a3453fe",
+      "rgb_sha256": "075e73ac23b33d9dcff26a578e35d4d95b4bd35ecd8ea65de2a72fec06f2159a",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, dough drop soup, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.dough_drop_soup"
+    },
+    {
+      "file": "dried_tea_leaves.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/dried_tea_leaves.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "1747541c2c09d70ce1611e3bbb13245de79f9072f58681213a2feaa53874a3c3",
+      "rgba_pixels_sha256": "3fa79c76086d8eb89216bb5f2a1c210a9634a7adc2df22c7b3748da8b54eec65",
+      "rgb_sha256": "3dc23e73b2444a54bee1d4c2903092d21354b2f7d3b52a6e047ed3cd79bbb04a",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, dried tea leaves, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.dried_tea_leaves"
+    },
+    {
+      "file": "dumpling.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/dumpling.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "42d550d819177e34c0d286e9093ba54fb5f1ca149c53f7fcc623f000d2821d11",
+      "rgba_pixels_sha256": "76aef9be56a618f509dfe3cdcfb7c6b006394333dc56fbba85d71d917ca3b37e",
+      "rgb_sha256": "c165b004fcbf689fd77c9d87ef41e63338f5a7442f489c9c0f8ddeef6137d2bf",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, dumpling, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.dumpling"
+    },
+    {
+      "file": "egg.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/egg.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "b7cc719def4c6fb16fc87c772952de03ef6714fc164269cf4acb028ae44fec87",
+      "rgba_pixels_sha256": "e755d8fadcab260057c8017101c110b2099d670a25107fdd802ef5d934eccd0e",
+      "rgb_sha256": "e570bd14a7422d7842552e57ef9c38d837f37e4fbef02f8bd17a363cdcfea929",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, egg, isolated on a white background",
+      "label_source": "filename fallback; review caption"
+    },
+    {
+      "file": "egg_fried_rice.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/egg_fried_rice.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "b6e77af3d90e1bf34de20af798ddd1e9f84289820b4cfa98528a7731806b13d2",
+      "rgba_pixels_sha256": "22d7087b67cf4070389c64be9341bd48ab983aea8c7ccdb41cf6896ad37b39c6",
+      "rgb_sha256": "0aa5bd4164b3920cb8c0728970cdf2e7d85a557d69f41d47e2e22dd37ff3f9b3",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, egg fried rice, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.egg_fried_rice"
+    },
+    {
+      "file": "empty_cup.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/empty_cup.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "222068918fd922e08b92f791218153b374c093e6462ea62629f221ef2b7101d7",
+      "rgba_pixels_sha256": "c9ad92b36579346b97d2599aebda55607707fb2867791ac918ba9652a570c04a",
+      "rgb_sha256": "57f4d72c0055148c094b26b61480358afd688b6d1a958aa78f83e03137da7cdb",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, empty teacup, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.empty_cup"
+    },
+    {
+      "file": "enamel_basin.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/enamel_basin.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "7379759a90dcf31552518405954a8100c177fc916e4374f66635cafdaa2c5411",
+      "rgba_pixels_sha256": "b9487b7a85c72f03cb7b2a5c694ff32674a0e446a26b3cc9af5ce5ba6d4a87f0",
+      "rgb_sha256": "ecb03245d4881e2e9dec1d662d39608bc9352c723a780422d81c82c485dff845",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, grease crock, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.enamel_basin"
+    },
+    {
+      "file": "end_style_sashimi.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/end_style_sashimi.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "088b5a4f82759ecbc4b802d9c29934ae7e54f786b183aa0a7110e5dcb5f4b5c9",
+      "rgba_pixels_sha256": "d3e1a33261f33c73eb76fa9ef1c505c56897fd22c953ecb89529500fd1804982",
+      "rgb_sha256": "7587f003bb33b1413c7c233f840f6636ebbc89fe60b45d69df19a57fadb40fb8",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, end style sashimi, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.end_style_sashimi"
+    },
+    {
+      "file": "farmer_boots.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/farmer_boots.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "c9b61fe4a5a5135db526485dbade0baf132df89e612c95bddc2c0c71b9b83ed1",
+      "rgba_pixels_sha256": "0fd5096eab76faf7745f60fe033087b2bbddf569857a0e1ceec171b872aa839a",
+      "rgb_sha256": "8d4badbc59cfaec8a412294e9bf2faae13d68b430c98674901a85609bb4d944f",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, farmer's boots, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.farmer_boots"
+    },
+    {
+      "file": "farmer_chest_plate.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/farmer_chest_plate.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "9917abac567e456b08fd7d3b5ddd58f9eb8ffb68a24df08b71fdb4573a15320f",
+      "rgba_pixels_sha256": "afe99a1ca097b2edc7db9d615f5133fefd9b5d475857ef74aae6166d27e8b154",
+      "rgb_sha256": "b1355af850576dbb961ae851c7c1cc112b6e2941f6856ba831673e8250b668b5",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, farmer's overalls, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.farmer_chest_plate"
+    },
+    {
+      "file": "farmer_leggings.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/farmer_leggings.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "01796887dfeca151274cec0f6e62f5261e8dcc5ee7ffc4b7bf50c805c5919f4e",
+      "rgba_pixels_sha256": "3c6e6c4db61d312b3cc926462065c5c3468d1fd754e9818aaa9bc6987fa6ed50",
+      "rgb_sha256": "34d32fa57ec937d7e29c2693f14ce17c535ed09c77ee8c0eebb2c8710664ad44",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, farmer's work pants, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.farmer_leggings"
+    },
+    {
+      "file": "fearsome_thick_soup.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/fearsome_thick_soup.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "08b576eeb206561e41bc47d6ce50dbbe934c5673452f354031060b5a5cf02a46",
+      "rgba_pixels_sha256": "4f23222369ce3dc4559abc8ea9c91c739b2869b6fde863d00b9e982c99bec727",
+      "rgb_sha256": "e4600867de26361fb8195a38739df6cb230e8c47a5698bc1be359424ae2cdc54",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, fearsome thick soup, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.fearsome_thick_soup"
+    },
+    {
+      "file": "fish_flavored_shredded_pork.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/fish_flavored_shredded_pork.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "c9ef3b818fcc65bf2702c74ef2b11dfa99735774eece001dd127cc1db3f32ca4",
+      "rgba_pixels_sha256": "d0470880cc95894964c45707599114b8c83fb9ad7861bea76060fa7a0351e843",
+      "rgb_sha256": "bde4107d86f23847c4c8a91bf0104c522ed1cb5c43bb1e55d9648ad2226b6091",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, fish flavored shredded pork, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.fish_flavored_shredded_pork"
+    },
+    {
+      "file": "fish_flavored_shredded_pork_rice_bowl.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/fish_flavored_shredded_pork_rice_bowl.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "7990bd27524e0d87d101e4d25337504c2daab1d08e869ca49a81f50cafd42ef5",
+      "rgba_pixels_sha256": "238ae322464b2840901db87539c7a8eb26dea03ab49618229c542d5323190684",
+      "rgb_sha256": "6f468f8a71e7045b311b8ba515b1850fc86c8b9568406fcf700496e2eae73657",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, fish flavored shredded pork on rice, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.fish_flavored_shredded_pork_rice_bowl"
+    },
+    {
+      "file": "flour.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/flour.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "471ea1e55ba01e4d2a975ce728954aec418fc61ee5618e941652da39c56477dd",
+      "rgba_pixels_sha256": "70c9a2a47305d9ca353f69dc4265badd9cee9c7a8c2d9f3a9e856b7f8f4b26fd",
+      "rgb_sha256": "c9854c000b1051180be724856313ba3acf8e8544b6516fd6af072a8204c11819",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, flour, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.flour"
+    },
+    {
+      "file": "flower_tea.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/flower_tea.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "2e379d88628ea075236ce386f2fc10759de3ebc5436f2363b62d9f003c76bf56",
+      "rgba_pixels_sha256": "5d6ee85df96fc442eaf21a184e7f05c1aa8a2a7c9c3ed8f895309bd447e49d8c",
+      "rgb_sha256": "54048b984c3dadc097058d9133fce8858f7608aa213f97f6b381f7c17f061461",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, flower tea, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.flower_tea"
+    },
+    {
+      "file": "fondant_pie.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/fondant_pie.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "031a6bc095af21b45c0306e7ea8ca43c80f8ac31e873ae1c9711087ba0db28f9",
+      "rgba_pixels_sha256": "42cddad98d139661fa1a1c4e0d4e7e2f1e5de68a9622a50092531084f6d56d78",
+      "rgb_sha256": "ce7bde1743f8a2bbd69ad45d552e26e364de6572dfe0e5f5c82fcfbec8f126f8",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, fondant pie, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.fondant_pie"
+    },
+    {
+      "file": "fondant_spider_eye.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/fondant_spider_eye.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "57c6392f2dbf7831c6b7a5b6523c4d8c625509e90b48951cc9bb16f8dd51410b",
+      "rgba_pixels_sha256": "fdd088114e588641ac6f84b532096e56fc5feb10f83cd7827541ec151b049c29",
+      "rgb_sha256": "3ee55cc6cb34b46bb54c42ac4ef61b33a73ceb768d3d0ef3e3401d2abe411fd6",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, fondant spider eye, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.fondant_spider_eye"
+    },
+    {
+      "file": "four_joy_meatball_soup.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/four_joy_meatball_soup.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "2cf01773c2d76d9e83f0206e4a50cf512c9a8339674fd8f575f730428c71006f",
+      "rgba_pixels_sha256": "125b7debd349e79be5d82ec9232901ec711ec7d40b6631caf7b9291567b78543",
+      "rgb_sha256": "259e7643968920d6b6b36e0102ca65b1b2c38daf2ad07137f62089f11d381ed9",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, four joy meatball soup, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.four_joy_meatball_soup"
+    },
+    {
+      "file": "fresh_tea_leaves.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/fresh_tea_leaves.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "c4fb33d670a465c2fd2f6c9fbcda2f125453a25ab71efd43770f5ba48cec82d4",
+      "rgba_pixels_sha256": "53db3036989b95886f31bf492822309c9eb67714b1b6f1d4e7a333b2ec90419c",
+      "rgb_sha256": "1b375fdf4be3df39b005c49764fcf374abccd45c085f23fd8716b01167eac190",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, fresh tea leaves, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.fresh_tea_leaves"
+    },
+    {
+      "file": "fried_caterpillar.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/fried_caterpillar.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "4eda0621572a80d01e2c1326d16abbd1f48957baee3eeed94da479a5d7a4893b",
+      "rgba_pixels_sha256": "5137a6c6e707a815301c557bc8b569f5cf9a10a7a903592b19efa06da83ace68",
+      "rgb_sha256": "37d68cf0e4acb35cef1d0160e1c2199d7541ade5d895a9dbef20d42ad0c66a6b",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, fried caterpillar, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.fried_caterpillar"
+    },
+    {
+      "file": "fried_egg.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/fried_egg.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "4e413ff63334e46b80b03613e87693a45f28ad275ad038681d225bb42d421d8a",
+      "rgba_pixels_sha256": "d3bbd0dea5d11ad336fe5143e25598bce1b9bbb72ef6bd941f7271574461bd87",
+      "rgb_sha256": "0463ae951017aa41ae1770f7746e39f129136c9d758d3f98671a43b6e2c1745e",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, fried egg, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.fried_egg"
+    },
+    {
+      "file": "fried_spring_roll.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/fried_spring_roll.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "dd847da2750876f92c46f22844f3a0852554416427f4d2148dd15d51084a4a29",
+      "rgba_pixels_sha256": "c7d1cbfe48962aa4030e2b3bafcf1f1d40f9817da629e78313516939cea6b4cc",
+      "rgb_sha256": "0cbd1daf410f1c1beaadaa12bbeee8d95b17058ac55c4a26d7916ed714ee0074",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, fried spring roll, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.fried_spring_roll"
+    },
+    {
+      "file": "frogspawn_jelly.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/frogspawn_jelly.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "362239328caa78556bb9d1be712b84f5766611e7dc64e6a61640928e103c96a4",
+      "rgba_pixels_sha256": "27af2bff521239ababfc74978b6dcd0f1a1349531b5d3a3d56fa4de56c371ea6",
+      "rgb_sha256": "ead24c951694c58c419da75c683f67b5b3b25600805609252149c2d9cb542ed6",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, frogspawn jelly, isolated on a white background",
+      "label_source": "filename fallback; review caption"
+    },
+    {
+      "file": "frost_lamb_chop.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/frost_lamb_chop.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "a4f572a23747dfba8aae81e2d0157f8eac867d1661896d79dc60b2c027a5f1c4",
+      "rgba_pixels_sha256": "82d14b5d440cb9489744554d8d76786ce41a1bba3804f58edf6d031379bb56d8",
+      "rgb_sha256": "22941e38bb502483825a2b0ee2d550a7f410101cae375f33562cecfc3a3cdad8",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, frost lamb chop, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.frost_lamb_chop"
+    },
+    {
+      "file": "fruit_basket.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/fruit_basket.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "cb8b43fd2b26d60cecf7cf90805a0aec97486cdc90e7d01c529055ff8a08ca4f",
+      "rgba_pixels_sha256": "e3ab5572654949bd64f137b8a788e2183539fc36fc75c7f7d1678466e53e04f7",
+      "rgb_sha256": "65f284b0b58ac521bddf99616901094a93220decf9d4fb07509a58bf3ef1b3f1",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, fruit basket, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.fruit_basket"
+    },
+    {
+      "file": "gold_kitchen_knife.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/gold_kitchen_knife.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "c61d3b642d2278aa80138845eeff3318e352fada0e92153a1ca4d41856f41741",
+      "rgba_pixels_sha256": "1055535ae88e9a3afda63f24569601ebd3b2bd3c64047df6560af0698e21935c",
+      "rgb_sha256": "1f387a3ff5c7ac7ca8d8d27624b8e6ce38a0253ec697913e719730e11578da72",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, gold kitchen knife, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.gold_kitchen_knife"
+    },
+    {
+      "file": "golden_salad.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/golden_salad.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "5d31bf001a5a1d591ada01e34aa62a3e76a8d1e2c65bd3ad942214675a01f386",
+      "rgba_pixels_sha256": "962e656f42f61649e92569bd7fff060a6766a9fc0641b399438a9eac4b7a854c",
+      "rgb_sha256": "f0fbe4cf0527be48bef210b85877fce18a049af679efdbeeb8944407a09fbbb6",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, golden salad, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.golden_salad"
+    },
+    {
+      "file": "green_chili.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/green_chili.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "ab4eabe2723d5dcfa1444da6ce2607d1737437926af72fc2344339b32aae68c9",
+      "rgba_pixels_sha256": "2951530226c37d0da97719a4b7200f89a05997facf414f7a86f0b62743c13046",
+      "rgb_sha256": "e44ee7b8de7f985557c888da45bb8119a718d1083cda19f76ecac4fcdf34bc1d",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, green chili, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.green_chili"
+    },
+    {
+      "file": "honey.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/honey.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "08285884c7c45755ac263e9604fe9fac470f43c2472c3821f8eab9e6c41be686",
+      "rgba_pixels_sha256": "8c18301660438f2be46c72fa342f83a991f0e9f8fc63be5956f116fb5cecb843",
+      "rgb_sha256": "b7782ddb00963f9b3f8423ac5f1eeea82a8ca579dad50066c2b0eef4bdb6dbdb",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, honey, isolated on a white background",
+      "label_source": "filename fallback; review caption"
+    },
+    {
+      "file": "hot_dry_noodles.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/hot_dry_noodles.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "458110e6bc61f5571df34140cbca94134540a841ca4955f1c403854913a13e6a",
+      "rgba_pixels_sha256": "951c539c1222e121494a9c3f1f1ae5a59157678f09b524b4f67f68782b7e2160",
+      "rgb_sha256": "a694d824393158a5b019c9ac225cfc4068f1a77ea620bc9a526d7f95529e06d4",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, hot dry noodles, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.hot_dry_noodles"
+    },
+    {
+      "file": "hui_noodle.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/hui_noodle.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "7a9b4860ea171e374746d9c3a61367b16fe81b548228ee03492a077d2bd35cab",
+      "rgba_pixels_sha256": "0e5a1cad693e598304433a167b6770a0884840f620c4cb606c80d7a9a080088b",
+      "rgb_sha256": "fb7eea61922738c9c16beed84fb50e52da3738b495afc68d53f65cb36600d1bd",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, lamb hui noodles, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.hui_noodle"
+    },
+    {
+      "file": "iron_kitchen_knife.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/iron_kitchen_knife.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "423dd51b8f1eee58226a7ff98ee1338296721998639b6a7bb6e00a8223bbbff8",
+      "rgba_pixels_sha256": "64d1d19a0a69468cc3e8cbf106ae17db45729fdc8241a561ca0c9380013944b3",
+      "rgb_sha256": "7dc1f633e0924cbad0ece84e4784b2898df55037c83a4544e545cdfc6256acc8",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, iron kitchen knife, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.iron_kitchen_knife"
+    },
+    {
+      "file": "kitchen_shovel_has_oil.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/kitchen_shovel_has_oil.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "132d4f970ec6cb7774c7062a57cd12868a1d46e5d427cd6a7e08ed00e670aaec",
+      "rgba_pixels_sha256": "75f4633b72f1bdab73aedc548b8ec1cf80c4154b8fac7458b67a5739e4c0d1bc",
+      "rgb_sha256": "04f03a5899d4a6371d8275990edbee25f91978584344611fb58d539d08d97980",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, cooking spatula with oil, isolated on a white background",
+      "label_source": "manual filename/state label"
+    },
+    {
+      "file": "kitchen_shovel_no_oil.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/kitchen_shovel_no_oil.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "bb076c33ec39aa1021331e8ffa3918cb09f70774b59d5dfae46e2226328d67b5",
+      "rgba_pixels_sha256": "09dc0fddb9fca215fa3af1c0c26acd99b84434a8a55790a4841b199787a73ac9",
+      "rgb_sha256": "98c90f5da8e24dcf893927dff3d5dd739ccc6fa2ace34c4f0ec0f372944590f6",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, cooking spatula, isolated on a white background",
+      "label_source": "manual filename/state label"
+    },
+    {
+      "file": "kitchenware_racks.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/kitchenware_racks.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "fb8697789ca2f06dd37eabbffbaa4b63df03f8bf90dabcfe5fdaa591a36604c3",
+      "rgba_pixels_sha256": "ee9b5db9c963074a8b9f78f44bf65c9775ff161a3769b6785e9258835132e919",
+      "rgb_sha256": "b74f9095909bebe4e680abd1d6d5e167b82ac4cd038b7f8042ecdc33dd507176",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, kitchenware racks, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.kitchenware_racks"
+    },
+    {
+      "file": "laba_congee.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/laba_congee.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "0dee1cb18bd710460a58855f44245e3218feda37c256c48e98c44164b18900a9",
+      "rgba_pixels_sha256": "75f3677248be793239a11da8bce651580585faa8ea5c9d2e813e02ce47d0aace",
+      "rgb_sha256": "b54e8493c8736622057ae834a08cc9ecfd9c3636c671487246995bb29ff09898",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, laba congee, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.laba_congee"
+    },
+    {
+      "file": "lamb_and_radish_soup.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/lamb_and_radish_soup.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "d1bc643f098d88df1d4d5bd397fe8103b34f00942bf60ac36a573550c777eadf",
+      "rgba_pixels_sha256": "1b22538e875781eda89f96db1c930edd16cdc57856835535f0846b46ff13bf17",
+      "rgb_sha256": "b2716f28984677dff18c8833c0384fc5b79565b6c89d00d41d63d7e34f95ff7d",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, mutton and radish soup, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.lamb_and_radish_soup"
+    },
+    {
+      "file": "lettuce.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/lettuce.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "5be9036f69ae4858a6a7180515361bdebde69afd7ca985f502360359ef1f2bf1",
+      "rgba_pixels_sha256": "cad125682f925e986461183369f88f68a12d26c044a6e604ca36c91955bb9fb8",
+      "rgb_sha256": "3916810e9620fe964b73ef13c66f3740efcbd2f3774ae7df54753dddf4195caf",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, lettuce, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.lettuce"
+    },
+    {
+      "file": "lettuce_seed.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/lettuce_seed.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "3315263f8f3caa2b26a805def01abb27d64e2afbdd50bd6388b31a29d3842d9f",
+      "rgba_pixels_sha256": "89b2de6d7d0d6bc01e35bcff7f1dac6a9a58c07207d5504826975ccf77e5086d",
+      "rgb_sha256": "32f8e0c6fa15b0bd9f6785b003f5197ef31cf7e8d311244125d849d0d2301796",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, lettuce seed, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.lettuce_seed"
+    },
+    {
+      "file": "mantou.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/mantou.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "44adbaded2aa0b7dbec2b6b40494cd0d1a100c38afd45d7251a2c34a0bf8e048",
+      "rgba_pixels_sha256": "3a8d4d62e2d76a122340fb4d63ade72b7467b68dc1003af06c4611818495e0fa",
+      "rgb_sha256": "6c7bb6b659a9f122d619ffc0e115a10405edb07f478329aa848b792adcd655d9",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, mantou, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.mantou"
+    },
+    {
+      "file": "meat_pie.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/meat_pie.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "3ce0f21e24c45314f3068e4c44cb09c3c6cf3c30d44edc4b38ba798ae0a10d3c",
+      "rgba_pixels_sha256": "5e9432bca68d97fe0e4367f40ac2f537dece6ffbed24585405a980306869f250",
+      "rgb_sha256": "42e9c34493f3af5ab6a278f14a0c6efedc981e2060dd71c3ace957d0b93a5374",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, meat pie, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.meat_pie"
+    },
+    {
+      "file": "millstone.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/millstone.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "b320e1a1379f6768e031106203712143bec0bd8f2a29b014e3a52992ed60ee4d",
+      "rgba_pixels_sha256": "bd8dc344fac2070f816949a0241e3297d6bc0d4dd7baeaa7e22690b7583ee488",
+      "rgb_sha256": "b689be0b007fc56fb3ef80b2451e9114ad4a904c1e3fe8289231da5bfd5cc1ea",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, millstone, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.millstone"
+    },
+    {
+      "file": "nether_style_sashimi.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/nether_style_sashimi.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "49742b81d4c05f78087f59319144f9393ff721e22484fa29c5ab3912f42d0aeb",
+      "rgba_pixels_sha256": "af5e9e402ba1f449fafb899c442d8a99e360446570c45a6b83ab3af2ba075a34",
+      "rgb_sha256": "2228ff1b1bdc5a61fa7235480e7893d27d066e986f673435c3bdf43ae23006e4",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, nether style sashimi, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.nether_style_sashimi"
+    },
+    {
+      "file": "netherite_kitchen_knife.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/netherite_kitchen_knife.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "dfa484bf9989aa92382bbbe851c2fc77552671ce41e1ffdf6fcc0b3cad089fc9",
+      "rgba_pixels_sha256": "ca092f82a2d5d8879dfcabdb1c0e0e42960107903a37dbf57d95b21876cd5599",
+      "rgb_sha256": "af667278d080c1ca32ce6c9f8ea67acc71d0d69648d58cf3aaebf6401bfad2a8",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, netherite kitchen knife, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.netherite_kitchen_knife"
+    },
+    {
+      "file": "numbing_spicy_chicken.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/numbing_spicy_chicken.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "e49f9030c3152e0a995e49e66620cd38d9775c8b0287af8679c43dccc620854c",
+      "rgba_pixels_sha256": "fedbaa185bd60b34703113caea2537793aec6bf6557384b616e91099941546e8",
+      "rgb_sha256": "88d056305a49e7594a83e96790dec4526e7faa77095effa8b969ad67f9b5c59a",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, numbing spicy chicken, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.numbing_spicy_chicken"
+    },
+    {
+      "file": "oil.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/oil.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "dd38cc3f7c7b28c632bfb223bb6da910748a60502bc339157a73fb4ef15626b4",
+      "rgba_pixels_sha256": "00ceca1fe42113281f0049ca5a073e36dc3a2b6082b6fa960dd0bbd999f75b74",
+      "rgb_sha256": "18b94b54912ade937d05346685cdc01b764a9b36e4fad9d470d81251b8ed5891",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, oil, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.oil"
+    },
+    {
+      "file": "oil_in_millstone.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/oil_in_millstone.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "b320d5803730e42933633af5c031892694bd73f6592c2d053b052db1d7cad467",
+      "rgba_pixels_sha256": "d49838488f16c3528e5257f0438516853e7089b8616590f3082670548ffbc322",
+      "rgb_sha256": "821f783217ac44c660afad3a9b0df39e824efd0d1c7682f557f98466e8ca837e",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, oil in millstone, isolated on a white background",
+      "label_source": "filename fallback; review caption"
+    },
+    {
+      "file": "oil_splashed_fish.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/oil_splashed_fish.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "fee47e699ebbaa147a31d4f87248fa0cdaa89616d80cca6717fc62e7e50c1d28",
+      "rgba_pixels_sha256": "6c099f6a6e85939e37782d2618d89d3831f9354833f9813a89a0b066c8f67080",
+      "rgb_sha256": "26086d713be771e6c4ce879052a81bfb74ff7bd5cda6ecd85b05f97238fa610c",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, oil-splashed fish, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.oil_splashed_fish"
+    },
+    {
+      "file": "oolong.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/oolong.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "ad9bfe45d73de299d402d1abc9e42aaecb210466d0301c0f264ffc082bb67d14",
+      "rgba_pixels_sha256": "68ae7b1fcf2558ff12a4fc85f11471df79f0fd1c8d3c3c337dff240304bee1cc",
+      "rgb_sha256": "7048113c9fcb0592509d6b6c54feccedbfa9896fdefa92f3de53bef8660a946f",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, dong ding oolong tea, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.oolong"
+    },
+    {
+      "file": "oolong_tea_bag.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/oolong_tea_bag.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "a1d95e061a520bf1eb5095212848a9aac0f6d050a5e82e49883147a2c76df5c4",
+      "rgba_pixels_sha256": "dd4adcf0d66c4819e788f23939ead2d73258d45acfe6a148a02ab96cc2720a75",
+      "rgb_sha256": "ae2ecab4a638ac6fb837511d97772fd337e983ac2f85a01ec27960f434e36be6",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, dong ding oolong tea bag, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.oolong_tea_bag"
+    },
+    {
+      "file": "pan_seared_knight_steak.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/pan_seared_knight_steak.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "1430346041353d1998ab7cc35c67f3e14c54a91d818ade2570a7d15aa41a6665",
+      "rgba_pixels_sha256": "a6f4c737634b4903198272d79a85c16ff728ba1083bf11c8499c7649d3e98576",
+      "rgb_sha256": "47074d59a492fb3e9044c2a0e4721c408d8d3c09b84c897ce1268bc0797432b7",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, pan-seared knight steak, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.pan_seared_knight_steak"
+    },
+    {
+      "file": "pork_bone_soup.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/pork_bone_soup.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "3f96960eabfc7618d6001b010cfa021690a0dacd85fb27e3a1fe368f089781da",
+      "rgba_pixels_sha256": "4ed75a87390be1e4032da10476bdddd23b6921c5764c18ec615d84a062ed745f",
+      "rgb_sha256": "b87b2b828766e9daebda02fda7b7cbe238a471faaac0ee76169b5e2c28d151f5",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, pork bone soup, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.pork_bone_soup"
+    },
+    {
+      "file": "pot_has_oil.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/pot_has_oil.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "a177c56639847f22738dae563cff7131f028824671a87d220366e89d21e063a0",
+      "rgba_pixels_sha256": "de5ef46b445f5786f3dd3af5dbcd78c791284f351d0bd54580551f1e0ce7f45c",
+      "rgb_sha256": "ea8f263e4bbfecd54eac0cee9606a4d41a7199bb8fab9f5e95d0a247d0670169",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, wok with oil, isolated on a white background",
+      "label_source": "manual filename/state label"
+    },
+    {
+      "file": "pot_no_oil.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/pot_no_oil.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "f410daed02334650e3e17c2f8b71bb91871d45dc789add1f732b99bbda23f0f7",
+      "rgba_pixels_sha256": "0bf3f313cdeb595b28b138eff3748fe80b449b614ddb6d6a371bb1c0e45e15c2",
+      "rgb_sha256": "88ce69158d7baec484437b5c4eeb3386800826b0fab0f964c6b5ae920a703d2b",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, empty wok, isolated on a white background",
+      "label_source": "manual filename/state label"
+    },
+    {
+      "file": "pufferfish_soup.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/pufferfish_soup.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "2d4a087e421a32dbedd7be4f6da55bed8de78df1898bf731475bde7b6f429d06",
+      "rgba_pixels_sha256": "4a266755481cc4a28106047a77386c399cd8fb5ad9325a29b0c500743e434706",
+      "rgb_sha256": "29566a49325ccf6615ce74e4598c00849a66f09499852ad9007ad15bbaf2047c",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, pufferfish soup, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.pufferfish_soup"
+    },
+    {
+      "file": "qingtuan.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/qingtuan.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "5c45c35960ebd6b35744bade3555f131068a0b8d831834831a9f94f2f1adfc64",
+      "rgba_pixels_sha256": "ee46deecde01ce5f388a51c147da0d1ed7b4c0da4efef4c14c21bcd248665814",
+      "rgb_sha256": "8cbf37bd17a7d5eb2f42052a09366fab410e52cf85bd60779ad8b195f672f793",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, qingtuan, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.qingtuan"
+    },
+    {
+      "file": "qingtuan_plate.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/qingtuan_plate.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "64c09f2c5ce49b11d209229c0f985a3c9fe0505736849358c741a66cec598912",
+      "rgba_pixels_sha256": "4ed5ef05c66630b1338ea4e1d4a9866fc587ffbe8d3a3e7b3bd22ba06baf7e7f",
+      "rgb_sha256": "82ae845611194f5df0e21c299174da83d8ecafa132af6fa2d798b43b6633f3b9",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, plate of qingtuan, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.qingtuan_plate"
+    },
+    {
+      "file": "raw_bamboo_tube_rice.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/raw_bamboo_tube_rice.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "2d716256bfaacb6f3346301a73e095ee239eb883458802322f6e6e8e4f7d3ff8",
+      "rgba_pixels_sha256": "cf7de9c1adcbcedd6290d7f4411b4e2461e2bb79e92379430e87cb867140cad6",
+      "rgb_sha256": "56b1b50bde3befc891cfc0b63c922a08ec25e5507e8c87513c9a4e3a0dc74999",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, raw bamboo tube rice, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.raw_bamboo_tube_rice"
+    },
+    {
+      "file": "raw_cow_offal.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/raw_cow_offal.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "fd6d7f208daf9694ee191c2cf9260b5930e45b3beed60ceae6e4c04256c43d83",
+      "rgba_pixels_sha256": "89e75ad801c85fe71b86c000ea31110788406cd31781d157e792153c91ef4c74",
+      "rgb_sha256": "ce6415ef67a7d1d33b30738ee3da5bee93a03671f2e584146a2d6263522b6745",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, raw cow offal, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.raw_cow_offal"
+    },
+    {
+      "file": "raw_cut_small_meats.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/raw_cut_small_meats.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "a5dbe1da7b414924ffb14134458d1e77790fe39415c37cbb1826bbcf3067a69a",
+      "rgba_pixels_sha256": "a88745e34c6b30a75307cf32046259e16a39adef6d67cb607513e341b39ae79a",
+      "rgb_sha256": "00de82f4fc8ebc46b4e3c5ae93ad059412bc67f75521206370c9bb7db319b35e",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, raw meat cuts, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.raw_cut_small_meats"
+    },
+    {
+      "file": "raw_dough_0.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/raw_dough_0.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "62a25a92457cbb5bc760256db568580adf585b90730225462e667c26e0989c5d",
+      "rgba_pixels_sha256": "5895c9adfcbacfaeee18422aae3f5b9f64ab7b651fc34e4683f8ef02b168ae13",
+      "rgb_sha256": "00a6400f721cbbf5b4890907716d2b4b060fb38bceea8a5312524d5b79be104c",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, raw dough, isolated on a white background",
+      "label_source": "manual filename/state label"
+    },
+    {
+      "file": "raw_dough_2.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/raw_dough_2.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "8778ff8d34830b937a7c388abefca064bf0a624426c83652d737b3e7099fb11c",
+      "rgba_pixels_sha256": "1a7d1e91e0dcfe73b8f839b4b98bdf727a1595db8bf4e8901e30326e6cf30c53",
+      "rgb_sha256": "0916819b2bc6b9d890197092d4620caf9543627dfdb100f99bcf0c796bca15c9",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, raw dough preparation stage two, isolated on a white background",
+      "label_source": "manual filename/state label"
+    },
+    {
+      "file": "raw_dough_3.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/raw_dough_3.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "e47fc8ffb2bb0ff6583a7ac1c828ada0be533ea4a0ec396e8a37a24a2d3806ec",
+      "rgba_pixels_sha256": "4771e3e00394e123839fb68169e41f4f462e2b6d1269de912c7fef3e5212ab05",
+      "rgb_sha256": "2e8a125788d9eac84a59f8bda92c0be607ee79dc83a69629119d5b4065e5cff1",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, raw dough preparation stage three, isolated on a white background",
+      "label_source": "manual filename/state label"
+    },
+    {
+      "file": "raw_dough_4.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/raw_dough_4.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "5a0d729ff1626dbde831fca6efd68507c446adb5c9d8e2942e76a189ee97075e",
+      "rgba_pixels_sha256": "0bfd2a6ad46078d5b2141bc71d1a095f7825c5d2d75219e62ddf925fd539349f",
+      "rgb_sha256": "0d6d7d95872c43b95243b6e3d9a140218af2130b2c79bb99ec75599d936bb829",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, raw dough preparation stage four, isolated on a white background",
+      "label_source": "manual filename/state label"
+    },
+    {
+      "file": "raw_lamb_chops.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/raw_lamb_chops.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "1d3f15b3529090fd5fa3873869f3adbe069245f6f0de056dff8c3e3a08003d68",
+      "rgba_pixels_sha256": "16b769b842a4529dd78c0f4ab6f48e5e2cd7d85dd1e5db128dbd0a147082bc21",
+      "rgb_sha256": "e5078b80d342625b7a08fc735b26d1a7906554b9c962b1e2af445abd947329a4",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, raw lamb chops, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.raw_lamb_chops"
+    },
+    {
+      "file": "raw_meatball.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/raw_meatball.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "37d07144a2f207e9df838acf28fd0ec3dad98183f090ba081ac549815a3e9ebd",
+      "rgba_pixels_sha256": "b57690392f765eb424b2611be11a0443b53db72b32bc4660b769103d7808ad5f",
+      "rgb_sha256": "bf1ffb0353a1def1d2e92cc5c28f4b414def67e95d4858c34c817cb9bfcdabcc",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, raw meatball, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.raw_meatball"
+    },
+    {
+      "file": "raw_noodles.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/raw_noodles.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "9ffa83d9b20462a9fc593c45d99dc6a443bae112e5d65e550b035b1ad9a12cfa",
+      "rgba_pixels_sha256": "309de817a3879c3ad6aa7f88308d21f7a0c7fbbdd2380a2bdd34e256f75b435f",
+      "rgb_sha256": "a8e5b56b15aaecae8b5516d3dac0fd14f0a19240887e6f6a3f1f23040ad21678",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, raw noodles, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.raw_noodles"
+    },
+    {
+      "file": "raw_pork_belly.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/raw_pork_belly.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "9f224efcc1fcb31a1d614086857aaffdc30935f3416d2959e98253085814d014",
+      "rgba_pixels_sha256": "9e7201631508670b75294ccf54f78cd21ad43960c9659d0ea3eeec0480f6216b",
+      "rgb_sha256": "6edbb4d5e06b24ad8a0bfc8b77970f492eee75b56e9c5ee7c6b29292f375b171",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, raw pork belly, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.raw_pork_belly"
+    },
+    {
+      "file": "raw_zongzi.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/raw_zongzi.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "95e0634b95fd5c27f2da92b9098279f015216a9c985d2afdecf5de298d4fb6c5",
+      "rgba_pixels_sha256": "f5b77ca3be68a7bdaeffc6f557cb43bdc3ad79c9ed8c366fb4525b0393040c00",
+      "rgb_sha256": "77ebe400b01a6cf896b4b74cb1cc436fd0ffec6edab7f618022451833647d2ee",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, raw zongzi, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.raw_zongzi"
+    },
+    {
+      "file": "recipe_item_has_recipe.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/recipe_item_has_recipe.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "d90d8ad66966db1918f05f7ba35c49b2220f765fa65f5ebb2624504ddd06628d",
+      "rgba_pixels_sha256": "4bd41ca894f5f1507d0e2f5170cf56405eebdec107f1606f34b05ccfc8e7ce4b",
+      "rgb_sha256": "3ed84f9a251a13c9aedf766ac776182eafddb1f6063029689a6ef162fc126be3",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, written recipe, isolated on a white background",
+      "label_source": "manual filename/state label"
+    },
+    {
+      "file": "recipe_item_no_recipe.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/recipe_item_no_recipe.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "39f9997323c60fed071a0ab742fa5886ea468e835d534bbc4bc078a5ebcd2a15",
+      "rgba_pixels_sha256": "14c2dbc462eee496109a6c9feae44dd6c5aa43d4ed14ac61453e8d0f5aad9349",
+      "rgb_sha256": "dd39e18af202747d9e18a1e56d5fabed06ac032e4e0b69e55585079794294200",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, blank recipe, isolated on a white background",
+      "label_source": "manual filename/state label"
+    },
+    {
+      "file": "red_chili.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/red_chili.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "3540678d264bf1824bd2d3f6b7c28654413b8d56da8439efdee9ee68044fa7f3",
+      "rgba_pixels_sha256": "d8bd2a5b922eead66ecb888e1cd9afd83d09717314123242fb7a81b21e75f19d",
+      "rgb_sha256": "fbc2a1c09f3e893db470a69b61ceb1bd689f823725316af37bde81706d60313d",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, red chili, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.red_chili"
+    },
+    {
+      "file": "red_mushroom_pot_soup.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/red_mushroom_pot_soup.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "faaa7dd77d41173636927bb134254fc26ccd7aeb1538de5325db6e725c11feb9",
+      "rgba_pixels_sha256": "f5687610ca39c65effd7a29d8ad1f7b9e538bb00ee146cfe1887d03fd6df9f29",
+      "rgb_sha256": "4e78367163a9936bcac7ece8d3015641151a30d891b1932b5f4858cd3f99d229",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, red mushroom pot soup, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.red_mushroom_pot_soup"
+    },
+    {
+      "file": "rice.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/rice.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "67c6b04b6103b35192f8d63d0caaab1243f712e6524787f8c01b362fc1933fbe",
+      "rgba_pixels_sha256": "16f9e81b8b7a5896fe772ed5acb32ec723bc2a1556dfebc977ac6628a7bf82dd",
+      "rgb_sha256": "dac5e2735ff8e0a0daf81441c6c7e1a407564083d0a02361a848b1695fe3e0b0",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, rice seed, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.rice"
+    },
+    {
+      "file": "rice_panicle.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/rice_panicle.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "4724f862ccceb60c521d732167342aa2e698b0e64b05e030f0422d690301c6fd",
+      "rgba_pixels_sha256": "dd832e9449b0650947216a70ab3258cb3edb2f6040f91c94116e52481e48332e",
+      "rgb_sha256": "e4708422be039392f39d0de10c13c8d9ad99580c03a3bc827b9ff0fc0157e381",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, rice panicle, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.rice_panicle"
+    },
+    {
+      "file": "sakura_fubuki.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/sakura_fubuki.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "b76fdc197fe05c6f73d5aad378f9b61b4dcf14ce61483061171933c251c7aed7",
+      "rgba_pixels_sha256": "7888a7c60d47c25d557b5746153c11e0b0fd39eeb7f0cc93520f6df6c9925586",
+      "rgb_sha256": "53b51b7575f22a9c701410cedfa0c0b91eed5698065e335b7f2c414eabc24e53",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, sakura fubuki, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.sakura_fubuki"
+    },
+    {
+      "file": "sakura_fubuki_tea_bag.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/sakura_fubuki_tea_bag.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "a62445198ac33e9ee1d859ef0d74a8a5675d67246e9e71f08c5e72f67a560c5d",
+      "rgba_pixels_sha256": "6ebeed1413ae52e9fdcfb4c3822416ce2a2013078d90e4cb978bf0e53e0538c8",
+      "rgb_sha256": "07ef835a2ee0e0cd4cde5aedcdf590d414679aed776bdb028f92f4f2eb3c0b8b",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, sakura fubuki tea bag, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.sakura_fubuki_tea_bag"
+    },
+    {
+      "file": "samsa.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/samsa.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "bd2e769beb6858b6d74bdbdbe44b9534336a8c91d79df749481da67ed7bb8293",
+      "rgba_pixels_sha256": "cbb03b634e6d5b306381ef21bdcddad28173d32219caf7d50ad1e9d9d08682e6",
+      "rgb_sha256": "6aa9393881995a1f8ec698a93ce6366208731f9c02891fddcda8f76500204d77",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, samsa, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.samsa"
+    },
+    {
+      "file": "sashimi.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/sashimi.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "6bd9577494bcf11aa6107d1d12505c9bbb326e93e67e75a7961e9f1df79f30f5",
+      "rgba_pixels_sha256": "f4f8620844c683342827518b2a4acd6d2d4a4057bc6726fff1d179b8dfe8bf2b",
+      "rgb_sha256": "71bda3e35567b99fc2bf3755a6de94ba036c94075e7f9b4d4b926e9b6bb136d5",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, sashimi, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.sashimi"
+    },
+    {
+      "file": "scarecrow.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/scarecrow.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "2672d2e4f94aad969312db64e04c0f00c58fecd4508f497edbde18cd36b5deaa",
+      "rgba_pixels_sha256": "eb3e8fb562b63b1d6cc54e4db15b9e3879421945cef761caed56beed56041882",
+      "rgb_sha256": "7bb364f5cfff41c859cbf822f171191e537e2a66f045c717a5223a578fa5fa85",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, scarecrow, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.scarecrow"
+    },
+    {
+      "file": "scramble_egg_with_tomatoes.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/scramble_egg_with_tomatoes.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "769a1b7ae33f4c67dfe30e59b51cfc915140cac475adf6790f2852c4dd98f001",
+      "rgba_pixels_sha256": "3c6cd9401e839a99aa2be0908f6924a8f824a8b964d5403a9aed27f04bc7d0bf",
+      "rgb_sha256": "7bdddf512435665f5e10b8dd2630c01990d2fb4b9a5bcd323129994fe89e4f2d",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, scramble egg with tomatoes, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.scramble_egg_with_tomatoes"
+    },
+    {
+      "file": "scramble_egg_with_tomatoes_rice_bowl.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/scramble_egg_with_tomatoes_rice_bowl.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "ffb6ecac3b8bafb341a78bea195e81679813ea56f3cc28d4b679582f65c55834",
+      "rgba_pixels_sha256": "fc3633df611aec7b07be2eb74657c069d8cc3088fc57be1598b1c6f477b21990",
+      "rgb_sha256": "e71193beedf7a1d7a6e56bdffd49046ede460ab947152488e8a710f7af3ac2bd",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, scramble egg with tomatoes on rice, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.scramble_egg_with_tomatoes_rice_bowl"
+    },
+    {
+      "file": "seafood_miso_soup.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/seafood_miso_soup.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "b1f53e449c35dc1ed21c13f79d36ac7c81c010979a09dfac36cea892b8f5f9c5",
+      "rgba_pixels_sha256": "b23c30344dc65744138bd0127bc536061b92b7c57d665b137a120c33ccf37ab8",
+      "rgb_sha256": "bbb0e5f31141253ffeaf1382e5e44b275e9aa9383b1c3fbec167e7ea433ff9a7",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, seafood miso soup, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.seafood_miso_soup"
+    },
+    {
+      "file": "shawarma_spit.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/shawarma_spit.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "8ace63b2cd7f28ab3b604732cfaea7e6d5f3f1911e2369321df41cb573e0eb3f",
+      "rgba_pixels_sha256": "feebf88b6ea757e6502c412035d79711744ad71330553dfb97f6e1fa302df731",
+      "rgb_sha256": "e0437ef8115c345f24610a7e506026de5fdda2d0550b870865ffa5a57a0545c7",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, shawarma spit, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.shawarma_spit"
+    },
+    {
+      "file": "shengjian_mantou.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/shengjian_mantou.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "3a43eca9009bc61521b6b347fefb28b499ca512f43427928fe8d3aa85f1b9dca",
+      "rgba_pixels_sha256": "bba43c3017f03fa788337b36e5fbff5f12fc45b04161ecd6329943a844f3e7c6",
+      "rgb_sha256": "b3f71ecda2bb059f878d192cc68a52e4d2ad72fdcca166f989bf90ca7df6d52f",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, shengjian mantou, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.shengjian_mantou"
+    },
+    {
+      "file": "shengjian_mantou_plate.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/shengjian_mantou_plate.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "fee1ca66bb4ad329ca3677be71e3bf851753b441dbf7a49695855f52d3e1b5f9",
+      "rgba_pixels_sha256": "5c47d9113c855b60ee3795e2de7be0593781635b8a7c007bac2367c4a7952736",
+      "rgb_sha256": "05bab28a413f9259caeb8385ab4a8e495d58c23b8a0fc47b32bad42c69251849",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, plate of shengjian mantou, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.shengjian_mantou_plate"
+    },
+    {
+      "file": "sickle.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/sickle.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "e6117c9e8bffbe6d444d67129add6c01a693d4b64cf8b0231dce77aba0671213",
+      "rgba_pixels_sha256": "aa92965bdcc9cdbca9c19cd15bed87c674315149ce0d8247dabe8a4848c27c37",
+      "rgb_sha256": "577befd304199a88ef30a7938ce3cecfb6baade4e5d0ca5b077a057e663995a9",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, sickle, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.sickle"
+    },
+    {
+      "file": "slime_ball_meal.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/slime_ball_meal.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "34c89c32d2740f08d2d91616dd61ce98af2d3625692b9eefaae7f86e4edf4c7b",
+      "rgba_pixels_sha256": "bb444674830d50a2b5cb2cd13aafe251edf812f17d7488eec4c4f2a972a10b25",
+      "rgb_sha256": "7058fb8c257276aa7acabaed3aa9143a5ab0c71ee9f271787fbb3a107f14eeb5",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, slime ball meal, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.slime_ball_meal"
+    },
+    {
+      "file": "spicy_blood_stew.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/spicy_blood_stew.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "994760b131e0c926181773534ef098e65f86a1408352e90866dfc0727a3a713d",
+      "rgba_pixels_sha256": "bf961d4ba6ee22d720dc4977c1f2055f64136f0a3aaecf1d3cc64aa861a4174e",
+      "rgb_sha256": "24875718e35e52afe1f32a13ef1d88b427413b3a5aaf95d9e0a5358d248ec841",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, spicy blood stew, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.spicy_blood_stew"
+    },
+    {
+      "file": "spicy_chicken.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/spicy_chicken.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "43917f289274bfe1a504e5f763cb005d9ea844849c77c87a5ddf617f4ba62a52",
+      "rgba_pixels_sha256": "b78fe48210d6275af2a64e74c6375e427e7953e9895cd981f0aeb03fad3fb8a8",
+      "rgb_sha256": "326bdc66d927d1e01da5127d53d90aaf58cf411cb81dedfef732c9bdcce95a82",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, spicy chicken, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.spicy_chicken"
+    },
+    {
+      "file": "spicy_rabbit_head.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/spicy_rabbit_head.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "c7251a301a3f34f85a94520aaf5d1beb93c31685b18861cd2f7e048bd2b54ba9",
+      "rgba_pixels_sha256": "04c50e711e1f07094a564a6b6f2eea064dde020d20cf5e86b323488e1e977439",
+      "rgb_sha256": "f6a1faf56e77bf029e5de0f01fca32f73542e43066941e461544b0cc826127a9",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, spicy rabbit head, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.spicy_rabbit_head"
+    },
+    {
+      "file": "stargazy_pie.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/stargazy_pie.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "a34c357c06115602dc442a2c82360f4feb31290da8569ee3da19264d62c9a325",
+      "rgba_pixels_sha256": "880ec1add068a2b11a0de1e1053ca72094388b799342386f157628899110a818",
+      "rgb_sha256": "7f9880fe7dabfb36c450e1689b5eb1c4fb1cbe7d04abba053adcda225ab85553",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, stargazy pie, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.stargazy_pie"
+    },
+    {
+      "file": "steamer_has_items.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/steamer_has_items.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "7368bb22682ea93083083253f744930f1544ccc8f6c27da77d98d4cae02c25fa",
+      "rgba_pixels_sha256": "95614183f01256ea8bc1b1d16d1d81dd02a8683d9727468f0e57fad9357e9ce1",
+      "rgb_sha256": "cd8b0e531bec984ee2915b1e90ef1cb85dc2399268ea943d192d425c9bb5949f",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, steamer with food, isolated on a white background",
+      "label_source": "manual filename/state label"
+    },
+    {
+      "file": "steamer_no_items.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/steamer_no_items.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "fef0bce7b90ae5485d4b0f257f069c443aa13b7ccaa46b83e6426513d9e27f1c",
+      "rgba_pixels_sha256": "69d5183ca5650b6e7dac9b1950087859604e52b67862b10c0d8069d7365c7e18",
+      "rgb_sha256": "ee472950f72a545914ec31b6fd8f6f79b4f975aed00099fec0913d962c7a5257",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, empty steamer, isolated on a white background",
+      "label_source": "manual filename/state label"
+    },
+    {
+      "file": "sticky_candy.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/sticky_candy.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "cc144245c705fef78cd652f44d83b1c22743858a7a37eacaba355b9891b6aa6a",
+      "rgba_pixels_sha256": "2e0419af6a6477888408b5f0eb6c0715561fb64e3422eabbc68e9dca8faa073a",
+      "rgb_sha256": "227cd22943cddb4a61afa96203adedc0e7aed61e8ea34c894c303ef97a20bf1c",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, sticky candy, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.sticky_candy"
+    },
+    {
+      "file": "sticky_candy_plate.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/sticky_candy_plate.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "9273a0e5dfd7aa33dd55e805499b9f1aaed9631c199b8495f5d5f70779e8ec99",
+      "rgba_pixels_sha256": "caf1b1c593b1f21d55aed591ef590058d338912c8bab8b24f477076e76a62dca",
+      "rgb_sha256": "f8cd8c8be7511cded267bde80bf8016d7a9314a152387f8013436ee2b77379d9",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, plate of sticky candy, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.sticky_candy_plate"
+    },
+    {
+      "file": "sticky_rice_cake.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/sticky_rice_cake.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "da402534ddd2b54467ac832efc50e33af7668f106c11e64c9c9c740201828a7e",
+      "rgba_pixels_sha256": "2c6dc0384f3fbb1095baa66cfb0a8f1e93069d95a28619c5dfd3f5bd1cb409f9",
+      "rgb_sha256": "5a5870699c461ce47c39670e6c2afe36f297dc15c802cf514f7b097bdd7ccf48",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, sticky rice cake, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.sticky_rice_cake"
+    },
+    {
+      "file": "sticky_rice_cake_plate.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/sticky_rice_cake_plate.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "be9ffde04b96de0921c0f3222057628dc68a7473f45c757b6ec30796b5f9fd2e",
+      "rgba_pixels_sha256": "22bebf1f606613095f98185d4a37bfb3f3f85279e320b50c2864e394f9581669",
+      "rgb_sha256": "1d97baaa4d9a3dbf07a037ef5218ac363073accf94d92c0cc6c1e35344200f01",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, plate of sticky rice cakes, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.sticky_rice_cake_plate"
+    },
+    {
+      "file": "stir_fried_pork_with_peppers.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/stir_fried_pork_with_peppers.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "337cb18b0ca82bb280aa4b3db88270ac3b884035cdd48c606c6dfcde2f6ef4a1",
+      "rgba_pixels_sha256": "d06f7c1a7b4bcd6070e05dbbe5e23f015a2d4769951e7f8036ec82c3eab52cb2",
+      "rgb_sha256": "b0664f0ddc33e6d2e5a5631b26a4968394010ffc1c30524cc202ba2638b0ecb3",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, stir-fried pork with peppers, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.stir_fried_pork_with_peppers"
+    },
+    {
+      "file": "stir_fried_pork_with_peppers_rice_bowl.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/stir_fried_pork_with_peppers_rice_bowl.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "26804d5312490dd6b684cd60b719b6eb934236eef7fd258c1006d5ff3644bffd",
+      "rgba_pixels_sha256": "27eabbbdac6561de31c03e243f35947f6d6dea51d8859861e43a8a11c7888960",
+      "rgb_sha256": "c799727492af829dc4993b638d6df9f3b746118927302ab7c0885325625229b1",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, stir-fried pork with peppers on rice, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.stir_fried_pork_with_peppers_rice_bowl"
+    },
+    {
+      "file": "straw_hat.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/straw_hat.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "29c6c1ea267d5b22438534d5ea39a1880f5ea77dbfecc15249ec9861742d0156",
+      "rgba_pixels_sha256": "a82a2b6c2c567e453f2e0cc58766232e48799ec58bc4210bc7aa2687ecf0b025",
+      "rgb_sha256": "3ecc6bc96bbe2ccf10212aed246cafc73c8a9d02270893dc613d0b03a54b2287",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, straw hat, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.straw_hat"
+    },
+    {
+      "file": "straw_hat_flower.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/straw_hat_flower.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "c138b4ede5953385890393b9a824cb6bfb86b6f931e8243ab50ae935171708df",
+      "rgba_pixels_sha256": "59b539d4a63038eddefa449f33af2da72abb5b0c40e57c3464729811658dd43d",
+      "rgb_sha256": "0373098e6c3c41e335c61cdb2fd595021442835c96814d92dfa8975409c923f3",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, flowery straw hat, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.straw_hat_flower"
+    },
+    {
+      "file": "stuffed_dough_food.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/stuffed_dough_food.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "f36348c72ddce7a7f115fe0f6669bc80d45722310784ff31469689baa7822df2",
+      "rgba_pixels_sha256": "74c0022d798aaae398cafac23c78e752dac06916071352a51e48c7dd9b511631",
+      "rgb_sha256": "e10f555c9325a7a79e0068e67c356543387504b67355b6ca165f42ee8b7f12ea",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, stuffed dough, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.stuffed_dough_food"
+    },
+    {
+      "file": "stuffed_tiger_skin_pepper.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/stuffed_tiger_skin_pepper.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "daf411a3926ed27e5900b3de572dcb82ffa343aa20d8fc1f733b939996e97507",
+      "rgba_pixels_sha256": "7ec27c6b76645a50fa7cdd18355b3b8011ffbc3406f5085e2e8a77a4f9865f4e",
+      "rgb_sha256": "9639525473cb1dc148b12527aced4188df7a54f3fd8ee764224eda03e4f6b7a3",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, stuffed tiger skin pepper, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.stuffed_tiger_skin_pepper"
+    },
+    {
+      "file": "sweet_and_sour_ender_pearls.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/sweet_and_sour_ender_pearls.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "f0142b80f7c11574cb477240f3a76bf84b5cf3831a41060db9d93734f5413296",
+      "rgba_pixels_sha256": "af4e72078eb451c370255f7b7d74793fb427538675b3f421acbb1f6287fb6a1e",
+      "rgb_sha256": "bdcd8419ee3ba86a63fe8332d084f23f6051a3ad4844a0ab7d730ef65d30280c",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, sweet and sour ender pearls, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.sweet_and_sour_ender_pearls"
+    },
+    {
+      "file": "sweet_and_sour_pork.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/sweet_and_sour_pork.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "6619cf97a117093e8d51bdfc3007080f8cc5a8cebe2c7b167a24b8c88a1b139e",
+      "rgba_pixels_sha256": "b48ac161fb1df9be7e641dafc9659f90288bd8fd1f1fbf2652d07a57d81e29c2",
+      "rgb_sha256": "2544fb6a0a8938eababa9484b751d380caec22149752252538344ceff5e0ea1b",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, sweet and sour pork, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.sweet_and_sour_pork"
+    },
+    {
+      "file": "sweet_and_sour_pork_rice_bowl.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/sweet_and_sour_pork_rice_bowl.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "5771d89a442318037c44d70c3d2c6aedc2ee5f88067464d2e725a2aa1a098764",
+      "rgba_pixels_sha256": "d0eca939968aa8f95732a6c518c47f21e16bea9db852bc40e2af568da2a31837",
+      "rgb_sha256": "6c1b26cd27e6dd90c68f74b4cd3eed828788b93abfba9eb2b360e8762a1ff3cb",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, sweet and sour pork on rice, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.sweet_and_sour_pork_rice_bowl"
+    },
+    {
+      "file": "tea_banner.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/tea_banner.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "8a0952508e8b7054510a487744b740222375b741cbbd1e57e2c4f83302245f3f",
+      "rgba_pixels_sha256": "d83acc996cb989a0e6acb2ccb4e6482e6a57da3ed36a4f5b876027e3fcc6ff12",
+      "rgb_sha256": "344ff2ee6fc26d2035419b233c9eb534b68df54b657da099fa4c402d9f29a997",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, tea banner, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.tea_banner"
+    },
+    {
+      "file": "tea_egg.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/tea_egg.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "e3852c17398d79a3b5812eb4ed7aa96ed68c5f994ad5a8f33483cf436d54e949",
+      "rgba_pixels_sha256": "b857a30c7427a4d7efa3d9613f420ccdc7f5f565d98410bf6c9c4e7f9e3bb48d",
+      "rgb_sha256": "0a8c60715a63e856d6051ae74bd715a632b9ab876db3f229ae34d819b94a4a7a",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, tea egg, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.tea_egg"
+    },
+    {
+      "file": "tea_seed.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/tea_seed.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "7e4a7c2cd2737ada2c6042a1cf00ca3b76de739476401c5131e1277dd85b5f08",
+      "rgba_pixels_sha256": "c0983b5bf1d4e823ebf761b00f7c361d498dc3e4dec3d57c4315b4018d48bcdf",
+      "rgb_sha256": "c875cbf010eed0cd0f2116a6cb2641f6cdad80da1d827c6db05d36a224f69034",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, tea seed, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.tea_seed"
+    },
+    {
+      "file": "teapot.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/teapot.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "d1822a9646bbbe10b45512b79a4fe79d161940ba87a3a826df54d84207fde84b",
+      "rgba_pixels_sha256": "50b14e01b97b55177c4fadf25516f64980afdbb513801c4dc7b418e655af8aba",
+      "rgb_sha256": "173fb071042eccd8fc02384a0a28df55ca0408952d5539acacb149cb2e5e15ac",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, teapot, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.teapot"
+    },
+    {
+      "file": "tieguanyin.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/tieguanyin.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "9da0183bbbecf61dd6d7abe98b072f6745cd36de48cec8076d9c2a869e60085b",
+      "rgba_pixels_sha256": "437960f80fdc458c4b007f90398021261d4977ce9539dbf5d0c51a9ef5db79f2",
+      "rgb_sha256": "7a1bf71714cccb04473ae8e983d0c6b122ee360bf88c4b19face11824439596a",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, tieguanyin, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.tieguanyin"
+    },
+    {
+      "file": "tieguanyin_tea_bag.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/tieguanyin_tea_bag.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "79f052ffd93a7d7524276c6d84551901ec2184640a550dbeaa31711f16f3ae9e",
+      "rgba_pixels_sha256": "10474fcac54cb4f76b0b69355f4b87b365b277a0371d00f21b097520c1f6b867",
+      "rgb_sha256": "e749c8469d3fdc47e3fa61e1ea318ca3d18cfa6812638759e3206622a5a4fad2",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, tieguanyin tea bag, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.tieguanyin_tea_bag"
+    },
+    {
+      "file": "tomato.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/tomato.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "072a9a07c31b6c2c89fcfce58135ce8dd267e667128107e0ad08c1a35dfa0b65",
+      "rgba_pixels_sha256": "a26673e3288cc4b0b75cdf61494a327415285f01350cdba7cbd11150622530c4",
+      "rgb_sha256": "e94499b67cbda10097a72f64ebd3fa3675b1a7d3022f1fbc4a7e81d57ac9f09c",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, tomato, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.tomato"
+    },
+    {
+      "file": "tomato_platter.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/tomato_platter.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "9684fefd3368fe12aa9bc281c19956da2f2f49902489c0733d6e543ef97aaa82",
+      "rgba_pixels_sha256": "ee9e437ca6cc7ff72730b788c2f0559eaac8e97466f412eca5db5a674e0c4118",
+      "rgb_sha256": "5727313802517ca5a7364720a76815372ccaa45a52ed99dec2dacd13a358e1e1",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, tomato platter, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.tomato_platter"
+    },
+    {
+      "file": "tomato_seed.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/tomato_seed.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "2ccd697bf78743fbcf778526468760319d9ed974ef7ff1284fd658b5993094ab",
+      "rgba_pixels_sha256": "cd852ccf1d19e74a520a69172717f8f7532a81088c40fae1b2e0c34bbe3fd111",
+      "rgb_sha256": "9b5c05e856774c60db766f1d7a421c5a39fc9659ad05b1698a72ede4699d0893",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, tomato seed, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.tomato_seed"
+    },
+    {
+      "file": "transmutation_lunch_bag_has_items.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/transmutation_lunch_bag_has_items.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "89af45766b7212077b66e104d9720d85d687aa194d491657249f4ff9d0941264",
+      "rgba_pixels_sha256": "32190c992c2091bacd53e02a77050ea6826739a6322cc96dc0986aca9c3be5c0",
+      "rgb_sha256": "5a1698f14f9b5b7b9c287b1a47442ff5439544b1816cc32c7efd3a190e7349dd",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, filled transmutation lunch bag, isolated on a white background",
+      "label_source": "manual filename/state label"
+    },
+    {
+      "file": "transmutation_lunch_bag_no_items.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/transmutation_lunch_bag_no_items.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "22c5f8e3075a83521e2433c3d2c05d19c0a31e5ca98164cb476c812430146cb2",
+      "rgba_pixels_sha256": "f116a696018833572da21cbc0f8fdc71ff6491764629ae47b44cb46315e526be",
+      "rgb_sha256": "0f1289028cab5b997d6c610a428cd9ee7b260900605af4be4745d90018306ae9",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, empty transmutation lunch bag, isolated on a white background",
+      "label_source": "manual filename/state label"
+    },
+    {
+      "file": "tundra_style_sashimi.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/tundra_style_sashimi.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "66628174960e1733623ffad8a28388621bc40357e4bbdbeac19969f891143887",
+      "rgba_pixels_sha256": "04f46c27b929a8c3ecdac667b7c2e4df4757cff8211de68ababfdea6b9eeee1a",
+      "rgb_sha256": "edb8aa29bc7b6df6204251843aaffec1ef60dd845a4d2a72165a82746e1e2dcc",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, tundra style sashimi, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.tundra_style_sashimi"
+    },
+    {
+      "file": "udon_noodle.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/udon_noodle.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "30532bbb158357885b91f8a5cabb271e684f88e79f78366cf3b919cb8a1ee17e",
+      "rgba_pixels_sha256": "22ac91e845a0bc3e7cc7818ecc5f63c5f1e396cdcd08b628a9bdf27e6bbb0ff0",
+      "rgb_sha256": "b0ad4388a54a7949aa563afedbd8a313cfac70ae283ed6f70e5166363bdc5208",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, udon noodle, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.udon_noodle"
+    },
+    {
+      "file": "warped_fungus_pot_soup.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/warped_fungus_pot_soup.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "9b271fd451d00b11213eda1842f52624afb72d78bf71621b7dc18c0beb792f4a",
+      "rgba_pixels_sha256": "9886b09b336553c1b270cee7b7f6d5559c6683efc8b795835be13fa1e6aa0604",
+      "rgb_sha256": "da136b4107340b8312206a998cb1c077747d1341399969ef4f89b7fb311ff76c",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, warped fungus pot soup, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.warped_fungus_pot_soup"
+    },
+    {
+      "file": "watermelon_platter.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/watermelon_platter.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "a30c2b117787c2a925da9d799764d6f84bbb5ba73b87eca59656b3cf4be2275e",
+      "rgba_pixels_sha256": "de4a1eb1da2bdb543903fc3daf15820bd982e7a761420a7cec9aec132f9995e0",
+      "rgb_sha256": "890ba814109b4aedb8c672d280f7a098707ed3c3633f68d32652af5f5076577e",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, watermelon platter, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.watermelon_platter"
+    },
+    {
+      "file": "wild_mushroom_rabbit_soup.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/wild_mushroom_rabbit_soup.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "f495990520f660d943074ffbca51c937c3da3f1f9c1b99956e73d8824998bb5d",
+      "rgba_pixels_sha256": "d68118ddcbe7f939120cc783cf624b0cd38a16a203189bed376a0659a3284c93",
+      "rgb_sha256": "f5742351fa0ff2a1accbd0b612c170583b7eb40ccbd1c172d68d9a69399c0bb4",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, wild mushroom rabbit soup, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.wild_mushroom_rabbit_soup"
+    },
+    {
+      "file": "wild_rice.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/wild_rice.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "705155114748d0fb8b57d19d1f9af47b015f1013119dd64f4efc5b98a3f4a19a",
+      "rgba_pixels_sha256": "3bcdabd3e44efadfe98fa3d9a48c94b6b582b5a59ac46b5ac5505dff7e547c61",
+      "rgb_sha256": "ac9cc2a674c9c0599dc152c7271b3bf8ade7c388643c73319d160be82424c114",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, wild rice seed, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.wild_rice"
+    },
+    {
+      "file": "zongzi.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/zongzi.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "650160b19a8c7d23d9eae99a73842c6e5bea90869b4f3331fad4cf7a5934f7a7",
+      "rgba_pixels_sha256": "1f067efce57ce1a84a8061eb7fec5e06b790f52153786849faf609f75a6a1973",
+      "rgb_sha256": "4c3a250de952c54393c208ddd112541068cb37d818498a1bf52a1059f2bb763a",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, cooked zongzi, isolated on a white background",
+      "label_source": "item.kaleidoscope_cookery.zongzi"
+    },
+    {
+      "file": "zongzi_plate.png",
+      "source": "src/main/resources/assets/kaleidoscope_cookery/textures/item/zongzi_plate.png",
+      "size": [
+        16,
+        16
+      ],
+      "source_sha256": "4f3b03a005d97babbeff08288c2b1f1d0718d7f02b2540c8dabcbe35ea038d81",
+      "rgba_pixels_sha256": "6089e997fd350dac2062a9b583bd13535b78ff1c289aacce55bbc9b0b1a53161",
+      "rgb_sha256": "173d6c1ce0ab23a6d8c1518044f29440815dd50bbb04d04da1a19c44b2483ab9",
+      "caption": "kc_item16, minecraft style item icon, 16x16 pixel art, plate of zongzi, isolated on a white background",
+      "label_source": "block.kaleidoscope_cookery.zongzi_plate"
+    }
+  ],
+  "excluded": [
+    {
+      "file": "fruit_basket_full.png",
+      "size": [
+        32,
+        32
+      ],
+      "reason": "3D model UV atlas, not a standalone item icon"
+    },
+    {
+      "file": "mystery_tea.png",
+      "size": [
+        16,
+        144
+      ],
+      "reason": "not a native static 16x16 icon (animation strip or other size)"
+    },
+    {
+      "file": "raw_dough_1.png",
+      "size": [
+        16,
+        16
+      ],
+      "reason": "duplicate RGBA pixels of raw_dough_0.png"
+    },
+    {
+      "file": "suspicious_stir_fry.png",
+      "size": [
+        16,
+        144
+      ],
+      "reason": "not a native static 16x16 icon (animation strip or other size)"
+    }
+  ]
+}

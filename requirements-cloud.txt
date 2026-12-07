@@ -1,0 +1,8 @@
+# Reuse the platform's PyTorch/ROCm. Never install CUDA torch or xformers here.
+diffusers==0.32.2
+huggingface-hub==0.34.3
+numpy==1.26.4
+Pillow==11.2.1
+safetensors==0.4.5
+transformers==4.54.1
+accelerate==1.8.1

@@ -1,0 +1,16 @@
+{
+  "resolution": 16,
+  "dataset_dir": "dataset/prepared/cookery-16x16/rgb",
+  "max_train_steps": 1000,
+  "batch_size": 16,
+  "learning_rate": 0.0002,
+  "block_out_channels": [64, 128, 128],
+  "layers_per_block": 2,
+  "num_train_timesteps": 1000,
+  "save_every": 500,
+  "log_every": 50,
+  "sample_count": 16,
+  "num_inference_steps": 100,
+  "seed": 42,
+  "num_threads": 4
+}
